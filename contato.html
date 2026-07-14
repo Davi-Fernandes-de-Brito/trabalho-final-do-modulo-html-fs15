@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contato</title>
+</head>
+<body>
+    <header>
+        <center>
+            <img 
+             src="img/Trigo & Tempo.png" 
+             alt="Logo da padaria Trigo & Tempo"
+             width="175px">
+        </center>
+        <h1><strong>Trigo & Tempo</strong></h1>
+        <ul>
+            <li>
+                <a href="index.html">Home</a>
+            </li>
+            <li>
+                <a href="produtos.html">Produtos</a>
+            </li>
+            <li>
+                <a href="sobre.html">Sobre</a>
+            </li>
+            <li>
+                <a href="contato.html">Contato</a>
+            </li>
+        </ul>
+        <br/>
+        <hr/>
+    </header>
+    <section id="pedido">
+        <h1>Faça seu pedido!</h1>
+        <p>
+            Preencha os campos abaixo e entraremos em contato para confirmar sua encomenda:
+        </p>
+        <form>
+            <div id="nome_completo">
+                <label for="ipt-nome">Nome Completo:</label> <br/>
+                <input 
+                type="text"
+                name="nome"
+                id="ipt-nome"
+                required>
+            </div>
+            <p></p>
+            <div id="melhor_email">
+                <label for="ipt-email">Seu melhor E-mail:</label><br/>
+                <input 
+                type="email"
+                name="email"
+                id="ipt-email"
+                required
+                placeholder="seunome@email.com">
+            </div>
+            <p></p>
+            <div id="numero">
+                <label for="ipt-numero">Seu número:</label><br/>
+                <input 
+                type="text"
+                name="numero"
+                id="ipt-numero"
+                required
+                placeholder="(85) 99999-9999">
+            </div>
+            <p></p>
+            <div id="data_encomenda">
+                <label for="ipt-date">Data para retirar a encomenda:</label><br/>
+                <input 
+                type="date"
+                name="date"
+                id="ipt-date"
+                required>
+            </div>
+            <p></p>
+            <div id="qual_produto">
+                <label for="ipt-produto">O que você deseja encomendar conosco?</label><br/s>
+                <select 
+                required
+                name="produto" 
+                id="ipt-produto"
+                required>
+                    <option 
+                    disabled
+                    selected>
+                        Selecione a sua encomenda...
+                    </option>
+                    <option value="pao_campanha">Pão de Campanha (Sourdough Clássico)</option>
+                    <option value="pao_rustico">Pão Rústico Integral com Castanhas</option>
+                    <option value="baguette">Baguette Tradicional</option>
+                    <option value="foccacia">Focaccia de Tomate Cereja e Alecrim</option>
+                    <option value="brioche_amanteigado">Brioche Amanteigado</option>
+                    <option value="bolo_cenoura">Bolo Caseiro de Cenoura com Chocolate</option>
+                    <option value="bolo_laranja">Bolo Caseiro de Laranja</option>
+                    <option value="sonho">Sonho Artesanal com Creme de Baunilha</option>
+                    <option value="croissant">Croissant Tradicional</option>
+                    <option value="cesta_cafe_manha">Cesta de Café da Manhã Completa (Especial)</option>
+                </select>
+            </div>
+            <p></p>
+            <div id="quantidade">
+                <label for="ipt-quantidade">E a quantidade?</label><br/>
+                <input 
+                type="number"
+                name="quantidade"
+                id="ipt-quantidade"
+                required>
+            </div><p></p>
+            <button type="submit">Finalizar pedido!</button>
+        </form>
+    </section>
+    <br/>
+    <hr/>
+    <section id="chamada">
+        <h2>Onde nos encontrar?</h2>
+        <img 
+        src="img/foto_do_cafe.png" 
+        alt="Duas xícaras de café"]
+        width="400px">
+        <ul>
+            <li><b>Endereço:</b> Rua das Amêndoas, 123 - Bairro Aldeota, Fortaleza - CE</li>
+            <br/>
+            <li><b>Horário de Funcionamento:</b> Terça a Sábado, das 07h às 19h | Domingos, das 07h às 12h.</li>
+            <br/>
+            <li><b>Telefone/WhatsApp:</b> (85) 99999-1234</li>
+        </ul>
+    </section>
+    <br/>
+    <hr/>
+    <footer>
+        <a href="index.html">Home</a>
+        <a href="produtos.html">Produtos</a>
+        <a href="sobre.html">Sobre</a>
+        <a href="contato.html">Contato</a>
+        <p>(85) 99999-1234 | @trigoetempo_padaria</p>
+        <p><b>© 2026 Trigo & Tempo Padaria Artesanal. Todos os direitos reservados. Projeto acadêmico.<br/></p>
+    </footer>
+</body>
+</html>
